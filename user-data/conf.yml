@@ -12,7 +12,7 @@ appConfig:
 # Main content - An array of sections, each containing an array of items
 sections:
   - name: 🏠
-    icon: 📖
     items:
       - title: 同等学力
+        icon: 📖
         url: https://exam.tidb.qzz.io
